@@ -22,12 +22,6 @@ Ensuite, en bas de la barre latérale, choisir le dossier de chaque système (cl
 
 macOS 14 ou plus, Mac Apple Silicon.
 
-## Linux
-
-Recomps existe aussi pour Linux : une application native en Rust ([egui](https://github.com/emilk/egui)), avec la même bibliothèque, les mêmes réglages et la même mise à jour intégrée. Le fichier est dans les mêmes [releases](https://github.com/VGioM/Recomps/releases) que la version Mac.
-
-- **Linux x86_64** : téléchargez `Recomps-<version>-linux-x86_64.AppImage`, rendez-le exécutable (`chmod +x`) et lancez-le. Les jeux Linux sont décompressés, rendus exécutables et se lancent depuis leur fiche. Le code est sur la branche [`linux`](https://github.com/VGioM/Recomps/tree/linux/linux).
-
 ## Utilisation
 
 - Un clic sur une jaquette ouvre sa fiche à droite ; un clic dans le vide ou Échap la ferme.
@@ -67,8 +61,3 @@ version signée avec le même certificat que la leur : il faut donc **garder ce
 certificat** (« VGioM Local Signing », dans le trousseau de session ; à exporter avec sa clé
 privée en lieu sûr). Une release signée avec un autre certificat devrait être
 réinstallée à la main par chacun.
-
-La version Linux va dans les mêmes releases, un fichier par
-plateforme : `<App>-<version>-macOS-arm64.zip`, `<App>-<version>-linux-x86_64.AppImage`. Chaque version suit sa propre numérotation et sa
-mise à jour intégrée ne prend que son fichier, dans la release la plus récente qui en
-contient un. Le code Linux est sur la branche `linux` (dossier `linux/`).
